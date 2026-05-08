@@ -1,0 +1,15 @@
+E:\PROJET NET\RealTimeStream.Application\bin\Debug\net8.0\RealTimeStream.Application.deps.json
+E:\PROJET NET\RealTimeStream.Application\bin\Debug\net8.0\RealTimeStream.Application.dll
+E:\PROJET NET\RealTimeStream.Application\bin\Debug\net8.0\RealTimeStream.Application.pdb
+E:\PROJET NET\RealTimeStream.Application\bin\Debug\net8.0\RealTimeStream.Domain.dll
+E:\PROJET NET\RealTimeStream.Application\bin\Debug\net8.0\RealTimeStream.Domain.pdb
+E:\PROJET NET\RealTimeStream.Application\obj\Debug\net8.0\RealTimeStream.Application.csproj.AssemblyReference.cache
+E:\PROJET NET\RealTimeStream.Application\obj\Debug\net8.0\RealTimeStream.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\PROJET NET\RealTimeStream.Application\obj\Debug\net8.0\RealTimeStream.Application.AssemblyInfoInputs.cache
+E:\PROJET NET\RealTimeStream.Application\obj\Debug\net8.0\RealTimeStream.Application.AssemblyInfo.cs
+E:\PROJET NET\RealTimeStream.Application\obj\Debug\net8.0\RealTimeStream.Application.csproj.CoreCompileInputs.cache
+E:\PROJET NET\RealTimeStream.Application\obj\Debug\net8.0\RealTime.782D0ACD.Up2Date
+E:\PROJET NET\RealTimeStream.Application\obj\Debug\net8.0\RealTimeStream.Application.dll
+E:\PROJET NET\RealTimeStream.Application\obj\Debug\net8.0\refint\RealTimeStream.Application.dll
+E:\PROJET NET\RealTimeStream.Application\obj\Debug\net8.0\RealTimeStream.Application.pdb
+E:\PROJET NET\RealTimeStream.Application\obj\Debug\net8.0\ref\RealTimeStream.Application.dll

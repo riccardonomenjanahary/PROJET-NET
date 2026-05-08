@@ -1,0 +1,11 @@
+E:\PROJET NET\RealTimeStream.Domain\bin\Debug\net8.0\RealTimeStream.Domain.deps.json
+E:\PROJET NET\RealTimeStream.Domain\bin\Debug\net8.0\RealTimeStream.Domain.dll
+E:\PROJET NET\RealTimeStream.Domain\bin\Debug\net8.0\RealTimeStream.Domain.pdb
+E:\PROJET NET\RealTimeStream.Domain\obj\Debug\net8.0\RealTimeStream.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\PROJET NET\RealTimeStream.Domain\obj\Debug\net8.0\RealTimeStream.Domain.AssemblyInfoInputs.cache
+E:\PROJET NET\RealTimeStream.Domain\obj\Debug\net8.0\RealTimeStream.Domain.AssemblyInfo.cs
+E:\PROJET NET\RealTimeStream.Domain\obj\Debug\net8.0\RealTimeStream.Domain.csproj.CoreCompileInputs.cache
+E:\PROJET NET\RealTimeStream.Domain\obj\Debug\net8.0\RealTimeStream.Domain.dll
+E:\PROJET NET\RealTimeStream.Domain\obj\Debug\net8.0\refint\RealTimeStream.Domain.dll
+E:\PROJET NET\RealTimeStream.Domain\obj\Debug\net8.0\RealTimeStream.Domain.pdb
+E:\PROJET NET\RealTimeStream.Domain\obj\Debug\net8.0\ref\RealTimeStream.Domain.dll

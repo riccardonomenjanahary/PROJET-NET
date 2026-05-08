@@ -1,0 +1,17 @@
+E:\PROJET NET\RealTimeStream.Infrastructure\bin\Debug\net8.0\RealTimeStream.Infrastructure.deps.json
+E:\PROJET NET\RealTimeStream.Infrastructure\bin\Debug\net8.0\RealTimeStream.Infrastructure.dll
+E:\PROJET NET\RealTimeStream.Infrastructure\bin\Debug\net8.0\RealTimeStream.Infrastructure.pdb
+E:\PROJET NET\RealTimeStream.Infrastructure\bin\Debug\net8.0\RealTimeStream.Application.dll
+E:\PROJET NET\RealTimeStream.Infrastructure\bin\Debug\net8.0\RealTimeStream.Domain.dll
+E:\PROJET NET\RealTimeStream.Infrastructure\bin\Debug\net8.0\RealTimeStream.Application.pdb
+E:\PROJET NET\RealTimeStream.Infrastructure\bin\Debug\net8.0\RealTimeStream.Domain.pdb
+E:\PROJET NET\RealTimeStream.Infrastructure\obj\Debug\net8.0\RealTimeStream.Infrastructure.csproj.AssemblyReference.cache
+E:\PROJET NET\RealTimeStream.Infrastructure\obj\Debug\net8.0\RealTimeStream.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\PROJET NET\RealTimeStream.Infrastructure\obj\Debug\net8.0\RealTimeStream.Infrastructure.AssemblyInfoInputs.cache
+E:\PROJET NET\RealTimeStream.Infrastructure\obj\Debug\net8.0\RealTimeStream.Infrastructure.AssemblyInfo.cs
+E:\PROJET NET\RealTimeStream.Infrastructure\obj\Debug\net8.0\RealTimeStream.Infrastructure.csproj.CoreCompileInputs.cache
+E:\PROJET NET\RealTimeStream.Infrastructure\obj\Debug\net8.0\RealTime.74C984D1.Up2Date
+E:\PROJET NET\RealTimeStream.Infrastructure\obj\Debug\net8.0\RealTimeStream.Infrastructure.dll
+E:\PROJET NET\RealTimeStream.Infrastructure\obj\Debug\net8.0\refint\RealTimeStream.Infrastructure.dll
+E:\PROJET NET\RealTimeStream.Infrastructure\obj\Debug\net8.0\RealTimeStream.Infrastructure.pdb
+E:\PROJET NET\RealTimeStream.Infrastructure\obj\Debug\net8.0\ref\RealTimeStream.Infrastructure.dll
